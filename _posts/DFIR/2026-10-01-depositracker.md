@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Automating Deposit Tracking | Google Apps Script, Gmail & Google Calendar
+title: Adele | Google Apps Script, Gmail & Google Calendar
 date: 2026-10-01
 categories: DFIR
 ---
