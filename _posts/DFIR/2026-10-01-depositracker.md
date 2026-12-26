@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Automating Deposit Tracking | Google Apps Script, Gmail & Google Calendar
-date: 2026-12-26
+date: 2026-10-01
 categories: Automation
 ---
 
