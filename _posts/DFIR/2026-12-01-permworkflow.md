@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Adele | Perm Consultation Workflow
-date: 2026-12-26
+date: 2026-12-01
 categories: Work
 ---
 
