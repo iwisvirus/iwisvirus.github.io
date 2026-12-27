@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Halloween | Instagram Vote Counting & Verification
+title: Adele | Instagram Vote Counting & Verification
 date: 2026-11-12
 categories: DFIR
 ---
