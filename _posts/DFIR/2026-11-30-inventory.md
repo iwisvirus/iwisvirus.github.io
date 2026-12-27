@@ -1,8 +1,8 @@
 ---
 layout: post
-title: Business Inventory | Product Inventory Management System
+title: Adele | Product Inventory Management System
 date: 2026-11-30
-categories: Projects
+categories: DFIR
 ---
 
 **Project Overview**
