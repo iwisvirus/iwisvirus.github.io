@@ -280,4 +280,5 @@ Current inventory = Opening inventory + Incoming shipments - Customer sales - St
 3. Product arrives at a salon location and is recorded as incoming inventory.
 4. Customer purchases are processed through Square.
 5. Staff purchases are recorded using the discounted staff price.
-6. Products taken
+6. Products taken for salon use are recorded as internal usage.
+7. Every movement is logged with its location, and periodic physical counts correct any discrepancies.

@@ -7,9 +7,9 @@ categories: Automation
 
 # Perm Consultation Workflow
 
-## December 26, 2026 — Initial Assignment
+## December 1, 2026 — Initial Assignment
 
-Steve asked me to review the existing balayage workflow and create a similar workflow for perms.
+I was asked to review the existing balayage workflow and create a similar workflow for perms.
 
 The main requirements were:
 
@@ -19,9 +19,9 @@ The main requirements were:
 - Include visual references to distinguish the different perm results.
 - Develop a workflow that helps guide the consultation and service selection process.
 
-Steve specifically mentioned that bleached hair generally does not work well with perms because it can result in frizz.
+It was specifically noted that bleached hair generally does not work well with perms because it can result in frizz.
 
-## December 26, 2026 — Initial Workflow Planning
+## December 2, 2026 — Initial Workflow Planning
 
 I initially considered building the workflow around the client's chemical history.
 
@@ -76,7 +76,7 @@ The first step would be to identify what treatments the client has previously ha
 - Assess whether chemically straightened sections remain.
 - Consider compatibility before attempting to introduce curls.
 
-## December 26, 2026 — Perm Design Classification
+## December 3, 2026 — Perm Design Classification
 
 After reviewing the importance of chemical history, I considered separating the actual perm styles into categories.
 
@@ -153,7 +153,7 @@ I also considered creating a separate category for men's perms.
 
 Down Perm and Root Perm can also be considered additional services depending on the client's desired hairstyle.
 
-## December 26, 2026 — Proposed Workflow Structure
+## December 5, 2026 — Proposed Workflow Structure
 
 After considering both chemical history and perm design classification, I decided that the workflow should combine these two components.
 
@@ -245,7 +245,7 @@ FINAL SERVICE RECOMMENDATION
 - Confirm the selected technique with the stylist.
 - Explain realistic expectations and potential limitations.
 
-## December 26, 2026 — Final Workflow Design Considerations
+## December 7, 2026 — Final Workflow Design Considerations
 
 The proposed workflow will prioritize the following:
 
@@ -272,3 +272,15 @@ Create a visual consultation workflow similar to the existing balayage workflow 
 - Guide the customer toward a realistic and suitable service.
 
 **The goal is to make perm consultations more consistent, understandable and visually guided.**
+
+---
+
+## December 8, 2026 — Workflow Diagram
+
+**English**
+
+![Perm consultation workflow in English](/images/perm-workflow-en.png)
+
+**한국어**
+
+![Perm consultation workflow in Korean](/images/perm-workflow-kr.png)

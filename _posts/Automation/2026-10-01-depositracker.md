@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Adele | Google Apps Script, Gmail & Google Calendar
-date: 2026-10-01
+date: 2026-10-21
 categories: Automation
 ---
 
@@ -27,9 +27,27 @@ The system was designed to process incoming e-transfer notifications, extract re
 
 ---
 
+# Timeline
+
+**October 2026**
+- Built the first North York tracker, then backfilled older receipts
+- Added Calendar testing notes and combined North York and Downtown into one sheet
+- Changed the review workflow several times based on daily use
+
+**November 2026**
+- Changed the Calendar note to the "WRITTEN FROM DEPOSIT TRACKER" format
+- Ran into refreshes that timed out or overwrote newly pasted links
+
+**December 2026**
+- Changed regular refreshes to check only the previous 24 hours of emails
+- Moved the daily refresh to 4:00 AM
+- Added rechecking of today's and future appointments to restore missing deposit notes
+
+---
+
 # Development Process
 
-## [Date] | Initial Problem Identification
+## October 21, 2026 | Initial Problem Identification
 
 The first step was identifying the manual workflow that needed to be automated.
 
@@ -50,7 +68,7 @@ The first step was identifying the manual workflow that needed to be automated.
 
 Create a centralized tracker that could connect information from Gmail, Google Sheets, and Google Calendar while minimizing manual data entry.
 
-## [Date] | Designing the Data Collection Workflow
+## October 21, 2026 | Designing the Data Collection Workflow
 
 The next step was determining how information would move between the different Google services.
 
@@ -72,7 +90,7 @@ Instead of blindly importing every matching email, the workflow used existing tr
 
 This made repeated refreshes safer and allowed the tracker to be updated without continuously recreating existing entries.
 
-## [Date] | Gmail Integration and Email Processing
+## October 22, 2026 | Gmail Integration and Email Processing
 
 Google Apps Script was used to automate Gmail searches and retrieve deposit notifications.
 
@@ -87,7 +105,7 @@ The email-processing workflow was designed to:
 
 **Processing strategy**
 
-The initial implementation included historical email processing beginning November 24.
+The first version imported older emails. A later rebuild backfilled deposits from November 24.
 
 The workflow was later refined to use a rolling 24-hour email window based on the previous refresh period.
 
@@ -97,7 +115,7 @@ This reduced unnecessary processing and made ongoing updates more manageable.
 
 Email content is not always perfectly consistent. The extraction process therefore needed to account for variations in formatting and incomplete information rather than assuming every notification would have identical content.
 
-## [Date] | Google Sheets Integration
+## October 23, 2026 | Google Sheets Integration
 
 Google Sheets served as the centralized deposit database and review interface.
 
@@ -131,7 +149,7 @@ The intended organization evolved to include:
 
 The spreadsheet was not simply intended to store transaction data. It also needed to function as an operational interface for identifying and resolving incomplete records.
 
-## [Date] | Google Calendar Integration and Appointment Matching
+## October 24, 2026 | Google Calendar Integration and Appointment Matching
 
 One of the more challenging parts of the project was connecting incoming deposits to the correct calendar appointments.
 
@@ -165,7 +183,7 @@ An incorrect match could be more problematic than leaving a record unresolved.
 
 For that reason, uncertain matches were designed to remain highlighted in yellow for manual review.
 
-## [Date] | Building a Manual Review Workflow
+## October 27, 2026 | Building a Manual Review Workflow
 
 Automation could handle straightforward cases, but not every deposit could be confidently matched.
 
@@ -192,7 +210,7 @@ For deposits that did not correspond to an appointment, staff could mark the rec
 
 This created a distinction between automated processing and human-confirmed decisions.
 
-## [Date] | Calendar Notes and Deposit Documentation
+## November 16, 2026 | Calendar Notes and Deposit Documentation
 
 Another requirement was ensuring that the deposit information was also documented directly in the corresponding Google Calendar event.
 
@@ -223,7 +241,7 @@ Calendar descriptions can be modified by other integrations or workflows.
 
 For example, another scheduling integration could potentially overwrite an event description. This meant that the tracker needed to consider how to restore missing deposit information without creating duplicate entries or overwriting unrelated calendar content.
 
-## [Date] | Scheduling and Automated Refreshes
+## December 11, 2026 | Scheduling and Automated Refreshes
 
 Once the main workflow was established, the next objective was reducing the need for staff to manually run the script.
 
@@ -246,7 +264,7 @@ The refresh schedule was refined to run at approximately 4:00 AM Toronto time.
 
 The rolling processing window helped reduce unnecessary historical email searches while allowing new transactions to be imported regularly.
 
-## [Date] | Troubleshooting and Reliability
+## December 23, 2026 | Troubleshooting and Reliability
 
 During development, several issues highlighted the importance of handling failures across integrated services.
 
@@ -397,4 +415,10 @@ Although this project was developed to automate a business workflow rather than 
 
 The workflow compared information from Gmail, Google Sheets, and Google Calendar to identify relationships between records.
 
-**Data
+**Data integrity**
+
+Receipt IDs and appointment links made it possible to trace each record back to its source, much like documenting where a piece of evidence came from.
+
+**Verification**
+
+A script reporting a successful write did not guarantee the note was still there later. Checking the actual result mattered.
