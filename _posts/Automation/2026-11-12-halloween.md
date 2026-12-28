@@ -2,7 +2,7 @@
 layout: post
 title: Adele | Instagram Vote Counting & Verification
 date: 2026-11-12
-categories: DFIR
+categories: Automation
 ---
 
 **Project overview**

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+<div class="section-terminal">
+  <div class="terminal-header">
+    <span style="color:#22c55e">iris@brain</span>:<span style="color:#60a5fa">~/automation</span>$ ls -lt posts/
+  </div>
+
+  <h1>Automation</h1>
+
+  <p>Workflows and tools I've built for Adele hair salon.</p>
+
+  {% if site.categories.Automation %}
+    {% assign posts = site.categories.Automation | sort: "date" | reverse %}
+    {% for post in posts %}
+      <article class="post">
+        <h3 class="post-title">
+          <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+        </h3>
+        <p class="post-date">{{ post.date | date: "%Y-%m-%d" }}</p>
+      </article>
+    {% endfor %}
+  {% else %}
+    <p class="muted">No posts yet.</p>
+  {% endif %}
+</div>

@@ -2,7 +2,7 @@
 layout: post
 title: Adele | Google Apps Script, Gmail & Google Calendar
 date: 2026-10-01
-categories: DFIR
+categories: Automation
 ---
 
 # Project Overview

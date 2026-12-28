@@ -2,7 +2,7 @@
 layout: post
 title: Adele | Product Inventory Management System
 date: 2026-11-30
-categories: DFIR
+categories: Automation
 ---
 
 **Project Overview**

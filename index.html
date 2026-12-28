@@ -93,7 +93,8 @@ title: Welcome
   <div class="terminal-line">> What would you like to explore?</div>
   <div class="terminal-line">&nbsp;</div>
   <div class="terminal-line muted">   [1] digital-forensics — Digital Forensics &amp; Incident Response journey</div>
-  <div class="terminal-line muted">   [2] chaos      — Creative chaos &amp; other interests</div>
+  <div class="terminal-line muted">   [2] automation — Business workflows &amp; tools I've built</div>
+  <div class="terminal-line muted">   [3] chaos      — Creative chaos &amp; other interests</div>
   <div class="terminal-line muted">   [help]         — show all available commands</div>
 
   <div class="input-line">
@@ -114,12 +115,15 @@ title: Welcome
     "1": () => redirect("Redirecting to Digital Forensics...", "{{ site.baseurl }}/category/digital-forensics/"),
     "dfir": () => redirect("Redirecting to Digital Forensics...", "{{ site.baseurl }}/category/digital-forensics/"),
     "digital-forensics": () => redirect("Redirecting to Digital Forensics...", "{{ site.baseurl }}/category/digital-forensics/"),
-    "2": () => redirect("Redirecting to Creative Chaos...", "{{ site.baseurl }}/category/other-interests/"),
+    "2": () => redirect("Redirecting to Automation...", "{{ site.baseurl }}/category/automation/"),
+    "automation": () => redirect("Redirecting to Automation...", "{{ site.baseurl }}/category/automation/"),
+    "3": () => redirect("Redirecting to Creative Chaos...", "{{ site.baseurl }}/category/other-interests/"),
     "chaos": () => redirect("Redirecting to Creative Chaos...", "{{ site.baseurl }}/category/other-interests/"),
     "help": () => `
       <div class="terminal-line hint">> Available commands:</div>
       <div class="terminal-line muted">&nbsp; 1 / dfir      — DFIR journey</div>
-      <div class="terminal-line muted">&nbsp; 2 / chaos     — Creative chaos</div>
+      <div class="terminal-line muted">&nbsp; 2 / automation — Workflows &amp; tools</div>
+      <div class="terminal-line muted">&nbsp; 3 / chaos     — Creative chaos</div>
       <div class="terminal-line muted">&nbsp; whoami        — who is iris?</div>
       <div class="terminal-line muted">&nbsp; ls            — list sections</div>
       <div class="terminal-line muted">&nbsp; about         — go to about page</div>
@@ -135,6 +139,7 @@ title: Welcome
     "ls": () => `
       <div class="terminal-line success">> sections/</div>
       <div class="terminal-line muted">&nbsp; dfir/         — forensics write-ups &amp; learning</div>
+      <div class="terminal-line muted">&nbsp; automation/   — workflows &amp; tools</div>
       <div class="terminal-line muted">&nbsp; chaos/        — curious minds &amp; interests</div>
       <div class="terminal-line muted">&nbsp; about/        — basic_info.txt</div>
       <div class="terminal-line muted">&nbsp; contact/      — reach.out</div>
